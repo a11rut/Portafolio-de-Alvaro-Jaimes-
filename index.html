@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Alvaro Jaimes - Ilustración y diseño</title>
+    <meta name="description" content="Portafolio de Alvaro Jaimes, estudiante de ingeniería multimedia especializado en ilustración, diseño editorial y character design.">
+    
+    <!-- Google Fonts: Inter y Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- Boxicons para iconos -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- RUIDO / GRAIN LIGERO -->
+    <div class="noise-overlay" aria-hidden="true"></div>
+
+    <!-- OVERLAY SIDEBAR -->
+    <div class="overlay" id="overlay" aria-hidden="true"></div>
+
+    <!-- NAVBAR GLOBAL -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#inicio" class="logo" aria-label="Inicio">AJ<span>.</span></a>
+            
+            <nav class="nav-links">
+                <a href="#inicio" class="nav-link active" data-i18n="nav_home">Inicio</a>
+                <a href="#servicios" class="nav-link" data-i18n="nav_services">Servicios</a>
+                <a href="#proyectos" class="nav-link" data-i18n="nav_projects">Proyectos</a>
+                <a href="#contacto" class="nav-link" data-i18n="nav_contact">Contacto</a>
+            </nav>
+
+            <div class="nav-controls">
+                <button class="lang-toggle" id="langToggle" aria-label="Cambiar idioma">
+                    <span class="lang-text">ES</span>
+                </button>
+                <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema oscuro/claro">
+                    <i class='bx bx-moon'></i>
+                </button>
+                <button class="menu-btn" id="menuBtn" aria-label="Abrir menú">
+                    <i class='bx bx-menu'></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- SIDEBAR COLAPSABLE -->
+    <aside class="sidebar" id="sidebar" aria-hidden="true">
+        <div class="sidebar-header">
+            <span class="logo">AJ<span>.</span></span>
+            <button class="close-btn" id="closeSidebarBtn" aria-label="Cerrar menú">
+                <i class='bx bx-x'></i>
+            </button>
+        </div>
+        <div class="sidebar-content">
+            <nav class="sidebar-nav">
+                <a href="#inicio" class="sidebar-link" data-i18n="nav_home">Inicio</a>
+                <a href="#servicios" class="sidebar-link" data-i18n="nav_services">Servicios</a>
+                <a href="#proyectos" class="sidebar-link" data-i18n="nav_projects">Proyectos</a>
+                <a href="#contacto" class="sidebar-link" data-i18n="nav_contact">Contacto</a>
+            </nav>
+            <div class="sidebar-filters" id="sidebarFilters">
+                <h3 data-i18n="filter_title">Filtrar por:</h3>
+                <!-- Inyectado con JS -->
+            </div>
+        </div>
+    </aside>
+
+    <main>
+        <!-- HERO -->
+        <section id="inicio" class="hero">
+            <!-- Estrellas flotantes decorativas -->
+            <div class="floating-star star-1" aria-hidden="true"><i class='bx bxs-star'></i></div>
+            <div class="floating-star star-2" aria-hidden="true"><i class='bx bxs-star'></i></div>
+            <div class="floating-star star-3" aria-hidden="true"><i class='bx bxs-star'></i></div>
+            <div class="floating-star star-4" aria-hidden="true"><i class='bx bxs-star'></i></div>
+            <div class="floating-star star-5" aria-hidden="true"><i class='bx bxs-star'></i></div>
+            <div class="floating-star star-6" aria-hidden="true"><i class='bx bxs-star'></i></div>
+            
+            <div class="container hero-content">
+                <h1 class="hero-title">Portafolio de Alvaro Jaimes</h1>
+                <h2 class="hero-subtitle" data-i18n="hero_subtitle">Ilustración y diseño</h2>
+                <p class="hero-slogan" data-i18n="hero_slogan">Ideas que comunican y conectan</p>
+                <div class="hero-cta">
+                    <a href="#proyectos" class="btn btn-primary" data-i18n="btn_projects">Ver proyectos</a>
+                    <a href="#contacto" class="btn btn-outline" data-i18n="btn_contact_me">Hablemos</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICIOS -->
+        <section id="servicios" class="services-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-i18n="services_title">Servicios</h2>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <i class='bx bx-package'></i>
+                        <h3 data-i18n="srv_1_title">Etiquetas y Packaging</h3>
+                        <p data-i18n="srv_1_desc">Diseño de empaques atractivos que destacan en el mercado.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class='bx bx-user-pin'></i>
+                        <h3 data-i18n="srv_2_title">Character Design</h3>
+                        <p data-i18n="srv_2_desc">Fichas de personaje completas para animación y videojuegos.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class='bx bx-book-open'></i>
+                        <h3 data-i18n="srv_3_title">Diseño Editorial</h3>
+                        <p data-i18n="srv_3_desc">Maquetación profesional multiplataforma.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROYECTOS -->
+        <section id="proyectos" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-i18n="projects_title">Proyectos</h2>
+                </div>
+                
+                <div class="filters-container" id="desktopFilters">
+                    <!-- Inyectado con JS -->
+                </div>
+
+                <div class="projects-grid" id="projectsGrid">
+                    <!-- Tarjetas dinámicas inyectadas con JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contacto" class="contact-section section-padding pattern-bg">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-i18n="contact_title">Hablemos</h2>
+                </div>
+
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <div class="info-card">
+                            <i class='bx bx-envelope'></i>
+                            <h3>Email</h3>
+                            <p>alvaro.jaimes@example.com</p>
+                        </div>
+                        <div class="info-card">
+                            <i class='bx bx-map'></i>
+                            <h3 data-i18n="contact_location">Ubicación</h3>
+                            <p>Colombia</p>
+                        </div>
+                        <div class="social-links">
+                            <a href="#" target="_blank" aria-label="Behance"><i class='bx bxl-behance'></i></a>
+                            <a href="#" target="_blank" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                            <a href="#" target="_blank" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                            <a href="https://wa.me/1234567890" target="_blank" aria-label="Whatsapp"><i class='bx bxl-whatsapp'></i></a>
+                        </div>
+                        <button class="btn btn-outline cv-btn" data-i18n="btn_cv"><i class='bx bx-download'></i> Descargar CV</button>
+                    </div>
+
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="name" data-i18n="form_name">Nombre completo</label>
+                            <input type="text" id="name" name="name" required placeholder="Ej: Juan Pérez">
+                            <span class="error-msg" id="nameError" data-i18n="err_name">Ingresa tu nombre.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="ejemplo@correo.com">
+                            <span class="error-msg" id="emailError" data-i18n="err_email">Ingresa un email válido.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" data-i18n="form_message">Mensaje</label>
+                            <textarea id="message" name="message" rows="5" required minlength="10" placeholder="Escribe tu mensaje..."></textarea>
+                            <span class="error-msg" id="messageError" data-i18n="err_msg">Mínimo 10 caracteres.</span>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            <span class="btn-text" data-i18n="btn_send">Enviar mensaje</span>
+                        </button>
+                        
+                        <div class="success-message" id="successMsg" aria-live="polite">
+                            <i class='bx bx-check-circle'></i>
+                            <p data-i18n="msg_success">¡Enviado con éxito!</p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; <span id="currentYear"></span> Alvaro Jaimes. <span data-i18n="footer_rights">Todos los derechos reservados.</span></p>
+        </div>
+    </footer>
+
+    <!-- MODAL ACCESIBLE -->
+    <dialog id="projectModal" class="project-modal" aria-labelledby="modalTitle">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModalBtn" aria-label="Cerrar detalles">
+                <i class='bx bx-x'></i>
+            </button>
+            <div class="modal-body" id="modalBody">
+                <!-- Inyectado por JS -->
+            </div>
+        </div>
+    </dialog>
+
+    <script src="script.js"></script>
+</body>
+</html>
